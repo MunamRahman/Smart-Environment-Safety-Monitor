@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/1c3574b4-65e9-4230-8c00-57760e1d1ab9
-
 # Smart Environment & Safety Monitor
 
 Arduino Mega 2560 R3 safety monitoring system built for **CSE323: Operating Systems Design (Section 03)** at North South University. It combines flame, water level, MQ gas, and IR motion detection into one low-cost unit with a 16x2 I2C LCD, piezo buzzer, and priority-based alert handling.
@@ -25,7 +21,7 @@ Watch the 4-minute walkthrough and live sensor demo:
 
 The 5-page technical report covers the system overview, hardware pinout and benchtop photos, all five engineering challenges in **STAR (Situation, Task, Action, Result)** format, limitations and future upgrades, GitHub links, and the project demo video section:
 
-- **PDF Report:** [Smart_Safety_Monitoring_Technical_Report.pdf](./Smart_Safety_Monitoring_Technical_Report.pdf)
+- **PDF Report:** [Smart_Safety_Monitoring_Technical_Report (1).pdf](./Smart_Safety_Monitoring_Technical_Report%20(1).pdf)
 
 ## Project Overview & OS Design Connection
 
@@ -54,17 +50,17 @@ Most home and lab safety alarms are expensive and only watch for one hazard at a
 4. **Priority Collisions & LCD Artifacts:** Added a strict `if / else if` priority chain (`Flame > Water > Gas > Motion`) and cleared each LCD row with 16 blank spaces before printing every 300 ms.
 5. **Breadboard Wiring Stability:** Tested each sensor branch individually and reseated the 5V and GND jumper rails to prevent resets during live testing.
 
-Full STAR details are in [Smart_Safety_Monitoring_Technical_Report.pdf](./Smart_Safety_Monitoring_Technical_Report.pdf).
+Full STAR details are in [Smart_Safety_Monitoring_Technical_Report (1).pdf](./Smart_Safety_Monitoring_Technical_Report%20(1).pdf).
 
 ## Repository Contents
 
 ```text
 Smart-Environment-Safety-Monitor/
 ├── README.md
-├── index.html                                    # GitHub Pages site with interactive 16x2 LCD simulator
-├── Smart_Safety_Monitor_Demo_Munam_.mp4          # 4-minute Bangla project demo video
-├── Smart_Safety_Monitoring_Technical_Report.pdf  # 5-page CSE323 technical report (STAR format + video preview)
-└── sensors.ino                                   # Arduino Mega 2560 R3 control code
+├── index.html                                        # GitHub Pages site with interactive 16x2 LCD simulator
+├── Smart_Safety_Monitor_Demo_Munam_.mp4              # 4-minute Bangla project demo video
+├── Smart_Safety_Monitoring_Technical_Report (1).pdf  # 5-page CSE323 technical report (STAR format + video preview)
+└── sensors.ino                                       # Arduino Mega 2560 R3 control code
 ```
 
 ## How to Run the Firmware
