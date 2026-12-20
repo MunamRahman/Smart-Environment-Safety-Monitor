@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/9487ec66-f979-4723-b6dd-6bd9f40ff847
+
 # Smart Environment & Safety Monitor
 
 Arduino Mega 2560 R3 safety monitoring system built for **CSE323: Operating Systems Design (Section 03)** at North South University. It combines flame, water level, MQ gas, and IR motion detection into one low-cost unit with a 16x2 I2C LCD, piezo buzzer, and priority-based alert handling.
